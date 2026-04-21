@@ -1,0 +1,24 @@
+# Objective
+Implement and understand KNN for classification using the Iris dataset.
+
+# Tools
+- Python (Google Colab / Jupyter)
+- Scikit-learn
+- Pandas, Matplotlib, Seaborn
+
+# Dataset
+- `Iris.csv` (150 samples, 3 species: Setosa, Versicolor, Virginica)
+
+# Steps Implemented
+1. Data loading and preprocessing
+2. Feature scaling with StandardScaler
+3. Train-test split
+4. KNN classifier with varying K values
+5. Accuracy vs K plot
+6. Final model evaluation (accuracy, confusion matrix, classification report)
+7. Decision boundary visualization (first two features)
+
+# Results
+- Best K ≈ 5–7 depending on split
+- Accuracy: ~95–98% on test set
+- Clear separation of species in decision boundary plot
